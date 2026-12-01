@@ -1,0 +1,1423 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Florian Sorko">
+      
+      
+      
+      
+      
+        <link rel="prev" href="../package-manager-helpers/">
+      
+      
+        <link rel="next" href="../terminal-config/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.4">
+    
+    
+      
+        <title>Youtube video-syncer - Florian Sorko</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.5cb9f1ba.min.css">
+      
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="Florian Sorko" class="md-header__button md-logo" aria-label="Florian Sorko" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Florian Sorko
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Youtube video-syncer
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Florian Sorko" class="md-nav__button md-logo" aria-label="Florian Sorko" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Florian Sorko
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Me
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Package manager helpers
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Package manager helpers
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../package-manager-helpers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Darwin / Mac OS - brew
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Projects
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Projects
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Youtube video-syncer
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Youtube video-syncer
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#table-of-contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Table of contents
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#youtube-video-syncer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Youtube video-syncer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sync-mpv-watch-later-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Sync MPV watch-later files
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#filestile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Filestile
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-podcast-publisher" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Local podcast publisher
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Local podcast publisher">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dynamic-range-compression" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dynamic range compression
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vimscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Vimscript
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vimscript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vim-plugins" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Vim Plugins
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vim Plugins">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mine" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mine
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patched" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Patched
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vim-mappings-and-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Vim mappings and functions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mini-projects" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mini projects
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#qiime2-galaxy-wrappers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Qiime2 Galaxy Wrappers
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Qiime2 Galaxy Wrappers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-was-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What was done
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What was done">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kubectl-completion-patching" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Kubectl Completion Patching
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execute-on-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Execute-on-files
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execute-in-repos" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Execute-in-repos
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execute" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Execute
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Terminal config
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Terminal config
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../terminal-config/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  dot-files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../terminal-config/kubectl-bash-completion-patching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Extend kubectl bash completions/extend oc bash completions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tiling window managers
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Tiling window managers
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tiling-window-managers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Darwin / Mac OS
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#table-of-contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Table of contents
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#youtube-video-syncer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Youtube video-syncer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sync-mpv-watch-later-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Sync MPV watch-later files
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#filestile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Filestile
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-podcast-publisher" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Local podcast publisher
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Local podcast publisher">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dynamic-range-compression" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dynamic range compression
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vimscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Vimscript
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vimscript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vim-plugins" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Vim Plugins
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vim Plugins">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mine" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mine
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patched" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Patched
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vim-mappings-and-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Vim mappings and functions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mini-projects" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mini projects
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#qiime2-galaxy-wrappers" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Qiime2 Galaxy Wrappers
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Qiime2 Galaxy Wrappers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-was-done" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What was done
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What was done">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kubectl-completion-patching" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Kubectl Completion Patching
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execute-on-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Execute-on-files
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execute-in-repos" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Execute-in-repos
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execute" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Execute
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<p>Projects</p>
+<h4 id="table-of-contents">Table of contents<a class="headerlink" href="#table-of-contents" title="Permanent link">&para;</a></h4>
+<ul>
+<li><a href="#youtube-video-syncer">Youtube video-syncer</a></li>
+<li><a href="#sync-mpv-watch-later-files">Sync MPV watch-later files</a></li>
+<li><a href="#filestile">Filestile</a></li>
+<li><a href="#local-podcast-publisher">Local podcast publisher</a></li>
+<li><a href="#vim-plugins">Vim plugins</a></li>
+<li><a href="#vim-mappings-and-functions">Vim mappings and functions</a></li>
+<li><a href="#mini-projects">Mini projects</a></li>
+<li><a href="#qiime2-galaxy-wrappers">Qiime2 Galaxy Wrappers</a></li>
+<li><a href="#kubectl-completion-patching">Kubectl completion patching</a></li>
+<li><a href="#execute-on-files">Execute-on-files</a></li>
+<li><a href="#execute-in-repos">Execute-in-repos</a></li>
+<li><a href="#execute">Execute</a></li>
+</ul>
+<h1 id="youtube-video-syncer">Youtube video-syncer<a class="headerlink" href="#youtube-video-syncer" title="Permanent link">&para;</a></h1>
+<p><a href="https://github.com/diepfote/golang-tools/tree/32d62f7cad6f27d7c0503ba92907fee74f0a25b1/video-syncer">video-syncer</a><br />
+Syncs youtube videos between 2 computers via text files.</p>
+<h1 id="sync-mpv-watch-later-files">Sync MPV watch-later files<a class="headerlink" href="#sync-mpv-watch-later-files" title="Permanent link">&para;</a></h1>
+<p><a href="https://github.com/diepfote/golang-tools/tree/7f86a2e32d83d6f09f6af758ed267eee826ddef6/sync-video-syncer-mpv-watch-later-files">sync-mpv-watch-later-files</a><br />
+Syncs <code>~/.config/mpv/watch_later</code> or <code>~/.local/state/mpv/watch_later</code> directories between 2 computers.
+Uses functionality found in <a href="#youtube-video-syncer">video-syncer</a> and <a href="https://github.com/diepfote/scripts/blob/fc09c10453e8527e3fb53a3c379b128310c60b69/normal-privileges_systemd_scripts/report-videos.sh">report-videos.sh</a></p>
+<h1 id="filestile">Filestile<a class="headerlink" href="#filestile" title="Permanent link">&para;</a></h1>
+<p><a href="https://github.com/diepfote/rust-tools/tree/f54abab35d87dc254806c83f9c6343a00fc6a551/filestile">filestile</a><br />
+Just keep one file of many that match a condition (and yes, this is a pun on turnstile and file).</p>
+<ol>
+<li>It will loop through all files in a given directory (non-recursive)</li>
+<li>if there is a regex match it will keep track of this file and note down its created_date</li>
+<li>if it encounters another match for this file it will update the entry if the file is older</li>
+<li>it will then re-loop through all files and remove any file it did not previously keep track of</li>
+</ol>
+<h1 id="local-podcast-publisher">Local podcast publisher<a class="headerlink" href="#local-podcast-publisher" title="Permanent link">&para;</a></h1>
+<p><a href="https://github.com/diepfote/local-podcast-publisher">local podcast publisher</a><br />
+Makes Podcasts available/downloadable on the local network.<br />
+Particularly useful if no-one officially published it to a podcasting platform.</p>
+<p>Note: it uses the following <code>ffprobe</code> and <code>ffmpeg</code> helpers:</p>
+<ul>
+<li><a href="https://github.com/search?q=repo%3Adiepfote%2Fscripts+ffprobe&amp;type=code">ffprobe</a></li>
+<li><a href="https://github.com/search?q=repo%3Adiepfote%2Fscripts%20ffmpeg&amp;type=code">ffmpeg</a></li>
+</ul>
+<h3 id="dynamic-range-compression">Dynamic range compression<a class="headerlink" href="#dynamic-range-compression" title="Permanent link">&para;</a></h3>
+<p><a href="https://github.com/diepfote/scripts/blob/939d8cde8284a62ac80ff3832c27add730d4b74c/source-me/posix-compliant-shells.sh#L443">download and drc a batch of files</a><br />
+As I do not like to have my ears blown out or not be able to hear
+what is being said on in video/on podcast. 
+So I always run dynamic range compression before I add tracks to the podcast feed.</p>
+<h1 id="vimscript">Vimscript<a class="headerlink" href="#vimscript" title="Permanent link">&para;</a></h1>
+<h2 id="vim-plugins">Vim Plugins<a class="headerlink" href="#vim-plugins" title="Permanent link">&para;</a></h2>
+<h3 id="mine">Mine<a class="headerlink" href="#mine" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="https://github.com/diepfote/vim-primitive-yamlsort">primitive-yaml-sort</a></li>
+</ul>
+<h3 id="patched">Patched<a class="headerlink" href="#patched" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="https://github.com/diepfote/vim-checkbox">vim-checkbox</a></li>
+<li><a href="https://github.com/diepfote/yaml-vim">yaml-vim</a></li>
+</ul>
+<h2 id="vim-mappings-and-functions">Vim mappings and functions<a class="headerlink" href="#vim-mappings-and-functions" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/plugins.vim#L739">parrot.nvim mappings</a>: a llm chat plugin</li>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/plugins.vim#L47">coc.nvim mappings</a>: a language server plugin</li>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/plugins.vim#L418">vim-ReplaceWithRegister mappings</a>: a plugin to simplify text replacement</li>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/plugins.vim#L432">visual copy to register mappings</a>: functions and mappings to simplify text yanking/copying</li>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/plugins.vim#L835">colorscheme handling</a>: ensure your colorscheme uses light!</li>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/vimrc#L548">Base64 encoding/decoding</a>: encode/decode your selection or the entire file</li>
+<li><a href="https://github.com/diepfote/.vim/blob/8c0299bb77086468e39853a8ee69ca304c1dbf75/vimrc#L620">Yaml to json (and vice-versa)</a>: convert your selection or the entire file</li>
+</ul>
+<h1 id="mini-projects">Mini projects<a class="headerlink" href="#mini-projects" title="Permanent link">&para;</a></h1>
+<ul>
+<li><a href="https://gist.github.com/search?q=user%3Adiepfote+%22mini-project%22&amp;ref=searchresults">github gists</a></li>
+</ul>
+<h1 id="qiime2-galaxy-wrappers">Qiime2 Galaxy Wrappers<a class="headerlink" href="#qiime2-galaxy-wrappers" title="Permanent link">&para;</a></h1>
+<ul>
+<li>Version: 2019.7</li>
+<li><a href="https://github.com/diepfote/qiime2_wrappers">repo</a></li>
+<li><a href="https://toolshed.g2.bx.psu.edu/view/florianbegusch/qiime2_suite">installable package for Galaxy Project</a></li>
+</ul>
+<h3 id="what-was-done">What was done<a class="headerlink" href="#what-was-done" title="Permanent link">&para;</a></h3>
+<p>We auto-generated xml config files for a <a href="https://galaxyproject.org/">Galaxy Project</a> to integrate the qiime2 cli into the UI of this tool.</p>
+<p>Qiime2 includes several commands and subcommands, each of these have their own options and flags.
+These needed to be parsed from the initial help page and then converted to a xml file per command-subcommand combination.</p>
+<h4 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h4>
+<p>help output:</p>
+<p><details>
+
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>(qiime2-2019.7) root@dd8a4d319d86:/data# qiime vsearch cluster-features-de-novo --help
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Usage: qiime vsearch cluster-features-de-novo [OPTIONS]
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  Given a feature table and the associated feature sequences, cluster the
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  features based on user-specified percent identity threshold of their
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  sequences. This is not a general-purpose de novo clustering method, but
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  rather is intended to be used for clustering the results of quality-
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  filtering/dereplication methods, such as DADA2, or for re-clustering a
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  FeatureTable at a lower percent identity than it was originally clustered
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>  at. When a group of features in the input table are clustered into a
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  single feature, the frequency of that single feature in a given sample is
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>  the sum of the frequencies of the features that were clustered in that
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>  sample. Feature identifiers and sequences will be inherited from the
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>  centroid feature of each cluster. See the vsearch documentation for
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>  details on how sequence clustering is performed.
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Inputs:
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  --i-sequences ARTIFACT FeatureData[Sequence]
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>                          The sequences corresponding to the features in
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>                          table.                                    [required]
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  --i-table ARTIFACT FeatureTable[Frequency]
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>                          The feature table to be clustered.        [required]
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Parameters:
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>  --p-perc-identity PROPORTION Range(0, 1, inclusive_start=False,
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>    inclusive_end=True)   The percent identity at which clustering should be
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>                          performed. This parameter maps to vsearch's --id
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>                          parameter.                                [required]
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>  --p-threads INTEGER Range(0, 256, inclusive_end=True)
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>                          The number of threads to use for computation.
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>                          Passing 0 will launch one thread per CPU core.
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>                                                                  [default: 1]
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>Outputs:
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>  --o-clustered-table ARTIFACT FeatureTable[Frequency]
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>                          The table following clustering of features.
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>                                                                    [required]
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a>  --o-clustered-sequences ARTIFACT FeatureData[Sequence]
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a>                          Sequences representing clustered features.
+</span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38" href="#__codelineno-0-38"></a>                                                                    [required]
+</span><span id="__span-0-39"><a id="__codelineno-0-39" name="__codelineno-0-39" href="#__codelineno-0-39"></a>Miscellaneous:
+</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40" href="#__codelineno-0-40"></a>  --output-dir PATH       Output unspecified results to a directory
+</span><span id="__span-0-41"><a id="__codelineno-0-41" name="__codelineno-0-41" href="#__codelineno-0-41"></a>  --verbose / --quiet     Display verbose output to stdout and/or stderr
+</span><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42" href="#__codelineno-0-42"></a>                          during execution of this action. Or silence output
+</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43" href="#__codelineno-0-43"></a>                          if execution is successful (silence is golden).
+</span><span id="__span-0-44"><a id="__codelineno-0-44" name="__codelineno-0-44" href="#__codelineno-0-44"></a>  --citations             Show citations and exit.
+</span><span id="__span-0-45"><a id="__codelineno-0-45" name="__codelineno-0-45" href="#__codelineno-0-45"></a>  --help                  Show this message and exit.
+</span></code></pre></div>
+
+</details></p>
+
+<p>generated xml:</p>
+<p><details>
+
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>&lt;?xml version="1.0" ?&gt;
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>&lt;tool id="qiime_vsearch_cluster-features-de-novo" name="qiime vsearch cluster-features-de-novo" version="2019.7"&gt;
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    &lt;description&gt; - De novo clustering of features.&lt;/description&gt;
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    &lt;requirements&gt;
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>        &lt;requirement type="package" version="2019.7"&gt;qiime2&lt;/requirement&gt;
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    &lt;/requirements&gt;
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    &lt;command&gt;&lt;![CDATA[
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>qiime vsearch cluster-features-de-novo
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>--i-sequences=$isequences
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>--i-table=$itable
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>--p-perc-identity="$ppercidentity"
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>#set $pthreads = '${GALAXY_SLOTS:-4}'
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>#if str($pthreads):
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a> --p-threads="$pthreads"
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>#end if
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>--o-clustered-table=oclusteredtable
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>--o-clustered-sequences=oclusteredsequences
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>;
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>cp oclusteredtable.qza $oclusteredtable;
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>cp oclusteredsequences.qza $oclusteredsequences
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>    ]]&gt;&lt;/command&gt;
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>    &lt;inputs&gt;
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>        &lt;param format="qza,no_unzip.zip" label="--i-sequences: ARTIFACT FeatureData[Sequence] The sequences corresponding to the features in table.                                    [required]" name="isequences" optional="False" type="data"/&gt;
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>        &lt;param format="qza,no_unzip.zip" label="--i-table: ARTIFACT FeatureTable[Frequency] The feature table to be clustered.        [required]" name="itable" optional="False" type="data"/&gt;
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>
+</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>        &lt;param label="--p-perc-identity: PROPORTION Range(0, 1, inclusive_start=False, inclusive_end=True)   The percent identity at which clustering should be performed. This parameter maps to vsearch's --id parameter.                                [required]" name="ppercidentity" optional="False" min="0" max="1" value="" exclude_min="True" exclude_max="False" type="float"/&gt;
+</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>    &lt;/inputs&gt;
+</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>    &lt;outputs&gt;
+</span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>        &lt;data format="qza" label="${tool.name} on ${on_string}: clusteredtable.qza" name="oclusteredtable"/&gt;
+</span><span id="__span-1-33"><a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>        &lt;data format="qza" label="${tool.name} on ${on_string}: clusteredsequences.qza" name="oclusteredsequences"/&gt;
+</span><span id="__span-1-34"><a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a>    &lt;/outputs&gt;
+</span><span id="__span-1-35"><a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a>    &lt;help&gt;&lt;![CDATA[
+</span><span id="__span-1-36"><a id="__codelineno-1-36" name="__codelineno-1-36" href="#__codelineno-1-36"></a>De novo clustering of features.
+</span><span id="__span-1-37"><a id="__codelineno-1-37" name="__codelineno-1-37" href="#__codelineno-1-37"></a>###############################
+</span><span id="__span-1-38"><a id="__codelineno-1-38" name="__codelineno-1-38" href="#__codelineno-1-38"></a>
+</span><span id="__span-1-39"><a id="__codelineno-1-39" name="__codelineno-1-39" href="#__codelineno-1-39"></a>Given a feature table and the associated feature sequences, cluster the
+</span><span id="__span-1-40"><a id="__codelineno-1-40" name="__codelineno-1-40" href="#__codelineno-1-40"></a>features based on user-specified percent identity threshold of their
+</span><span id="__span-1-41"><a id="__codelineno-1-41" name="__codelineno-1-41" href="#__codelineno-1-41"></a>sequences. This is not a general-purpose de novo clustering method, but
+</span><span id="__span-1-42"><a id="__codelineno-1-42" name="__codelineno-1-42" href="#__codelineno-1-42"></a>rather is intended to be used for clustering the results of quality-
+</span><span id="__span-1-43"><a id="__codelineno-1-43" name="__codelineno-1-43" href="#__codelineno-1-43"></a>filtering/dereplication methods, such as DADA2, or for re-clustering a
+</span><span id="__span-1-44"><a id="__codelineno-1-44" name="__codelineno-1-44" href="#__codelineno-1-44"></a>FeatureTable at a lower percent identity than it was originally clustered
+</span><span id="__span-1-45"><a id="__codelineno-1-45" name="__codelineno-1-45" href="#__codelineno-1-45"></a>at. When a group of features in the input table are clustered into a single
+</span><span id="__span-1-46"><a id="__codelineno-1-46" name="__codelineno-1-46" href="#__codelineno-1-46"></a>feature, the frequency of that single feature in a given sample is the sum
+</span><span id="__span-1-47"><a id="__codelineno-1-47" name="__codelineno-1-47" href="#__codelineno-1-47"></a>of the frequencies of the features that were clustered in that sample.
+</span><span id="__span-1-48"><a id="__codelineno-1-48" name="__codelineno-1-48" href="#__codelineno-1-48"></a>Feature identifiers and sequences will be inherited from the centroid
+</span><span id="__span-1-49"><a id="__codelineno-1-49" name="__codelineno-1-49" href="#__codelineno-1-49"></a>feature of each cluster. See the vsearch documentation for details on how
+</span><span id="__span-1-50"><a id="__codelineno-1-50" name="__codelineno-1-50" href="#__codelineno-1-50"></a>sequence clustering is performed.
+</span><span id="__span-1-51"><a id="__codelineno-1-51" name="__codelineno-1-51" href="#__codelineno-1-51"></a>
+</span><span id="__span-1-52"><a id="__codelineno-1-52" name="__codelineno-1-52" href="#__codelineno-1-52"></a>Parameters
+</span><span id="__span-1-53"><a id="__codelineno-1-53" name="__codelineno-1-53" href="#__codelineno-1-53"></a>----------
+</span><span id="__span-1-54"><a id="__codelineno-1-54" name="__codelineno-1-54" href="#__codelineno-1-54"></a>sequences : FeatureData[Sequence]
+</span><span id="__span-1-55"><a id="__codelineno-1-55" name="__codelineno-1-55" href="#__codelineno-1-55"></a>    The sequences corresponding to the features in table.
+</span><span id="__span-1-56"><a id="__codelineno-1-56" name="__codelineno-1-56" href="#__codelineno-1-56"></a>table : FeatureTable[Frequency]
+</span><span id="__span-1-57"><a id="__codelineno-1-57" name="__codelineno-1-57" href="#__codelineno-1-57"></a>    The feature table to be clustered.
+</span><span id="__span-1-58"><a id="__codelineno-1-58" name="__codelineno-1-58" href="#__codelineno-1-58"></a>perc_identity : Float % Range(0, 1, inclusive_start=False, inclusive_end=True)
+</span><span id="__span-1-59"><a id="__codelineno-1-59" name="__codelineno-1-59" href="#__codelineno-1-59"></a>    The percent identity at which clustering should be performed. This
+</span><span id="__span-1-60"><a id="__codelineno-1-60" name="__codelineno-1-60" href="#__codelineno-1-60"></a>    parameter maps to vsearch's --id parameter.
+</span><span id="__span-1-61"><a id="__codelineno-1-61" name="__codelineno-1-61" href="#__codelineno-1-61"></a>Returns
+</span><span id="__span-1-62"><a id="__codelineno-1-62" name="__codelineno-1-62" href="#__codelineno-1-62"></a>-------
+</span><span id="__span-1-63"><a id="__codelineno-1-63" name="__codelineno-1-63" href="#__codelineno-1-63"></a>clustered_table : FeatureTable[Frequency]
+</span><span id="__span-1-64"><a id="__codelineno-1-64" name="__codelineno-1-64" href="#__codelineno-1-64"></a>    The table following clustering of features.
+</span><span id="__span-1-65"><a id="__codelineno-1-65" name="__codelineno-1-65" href="#__codelineno-1-65"></a>clustered_sequences : FeatureData[Sequence]
+</span><span id="__span-1-66"><a id="__codelineno-1-66" name="__codelineno-1-66" href="#__codelineno-1-66"></a>    Sequences representing clustered features.
+</span><span id="__span-1-67"><a id="__codelineno-1-67" name="__codelineno-1-67" href="#__codelineno-1-67"></a>    ]]&gt;&lt;/help&gt;
+</span><span id="__span-1-68"><a id="__codelineno-1-68" name="__codelineno-1-68" href="#__codelineno-1-68"></a>&lt;macros&gt;
+</span><span id="__span-1-69"><a id="__codelineno-1-69" name="__codelineno-1-69" href="#__codelineno-1-69"></a>    &lt;import&gt;qiime_citation.xml&lt;/import&gt;
+</span><span id="__span-1-70"><a id="__codelineno-1-70" name="__codelineno-1-70" href="#__codelineno-1-70"></a>&lt;/macros&gt;
+</span><span id="__span-1-71"><a id="__codelineno-1-71" name="__codelineno-1-71" href="#__codelineno-1-71"></a>&lt;expand macro="qiime_citation"/&gt;
+</span><span id="__span-1-72"><a id="__codelineno-1-72" name="__codelineno-1-72" href="#__codelineno-1-72"></a>&lt;/tool&gt;
+</span></code></pre></div>
+
+</details></p>
+
+<h1 id="kubectl-completion-patching">Kubectl Completion Patching<a class="headerlink" href="#kubectl-completion-patching" title="Permanent link">&para;</a></h1>
+<p>What does it do?</p>
+<p>It allows you to add completions for custom written <code>kubectl</code>
+plugins, <code>krew</code> plugins and you can even modify how things like <code>namespaces</code>
+are completed.<br />
+Lattermost I use to cache <code>namespaces</code> if the <code>$KUBECONFIG</code> is unmodified.
+This way if I hit <code>&lt;TAB&gt;</code> after <code>-n</code> I receive suggestions without delay.</p>
+<p>For more details <a href="../terminal-config/kubectl-bash-completion-patching/index.html">click</a></p>
+<h1 id="execute-on-files">Execute-on-files<a class="headerlink" href="#execute-on-files" title="Permanent link">&para;</a></h1>
+<p>Run arbitrary commands on files simultaneously/concurrently.</p>
+<p>For more details <a href="https://github.com/diepfote/golang-tools/tree/621f347afe3196753d8df22daa120fa024d0fdf7/execute-on-files">click</a></p>
+<h1 id="execute-in-repos">Execute-in-repos<a class="headerlink" href="#execute-in-repos" title="Permanent link">&para;</a></h1>
+<p>Run arbitrary commands in git repos or plain old directories simultaneously/concurrently.</p>
+<p>For more details <a href="https://github.com/diepfote/golang-tools/tree/621f347afe3196753d8df22daa120fa024d0fdf7/execute-in-repos">click</a></p>
+<h1 id="execute">Execute<a class="headerlink" href="#execute" title="Permanent link">&para;</a></h1>
+<p>A replacement of <a href="#execute-in-repos">execute-in-repos</a> and <a href="#execute-on-files">execute-on-files</a>
+written in rust.</p>
+<p>For more details <a href="https://github.com/diepfote/rust-tools/tree/fbd40deac4c27b6e3d89873a1395365877b13d92/execute">click</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["search.highlight","search.suggest","search.share"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
+      
+    
+  </body>
+</html>
