@@ -21,9 +21,10 @@ find -name '*.jpg' -exec sh -c 'mkdir -p '"$temp_docs"'/"$(dirname "$0")" && cp 
 find -name '*.jpeg' -exec sh -c 'mkdir -p '"$temp_docs"'/"$(dirname "$0")" && cp "$0" '"$temp_docs"'/"$0" ' {} \;
 find -name '*.txt' -exec sh -c 'mkdir -p '"$temp_docs"'/"$(dirname "$0")" && cp "$0" '"$temp_docs"'/"$0" ' {} \;
 find -name '*.md' -exec sh -c 'mkdir -p '"$temp_docs"'/"$(dirname "$0")" && cp "$0" '"$temp_docs"'/"$0" ' {} \;
-cp mkdocs.yml "$temp"
+cp zensical.toml "$temp"
 pushd "$temp"
-mkdocs build
+docker run --rm -v "$PWD":/docs zensical/zensical:0.1.4 build
+# docker run -p 8000:8000 --rm -v "$PWD":/docs zensical/zensical:0.1.4 serve -a 0.0.0.0:8000
 popd
 
 echo
