@@ -89,6 +89,8 @@ This is implemented via [trickle](https://github.com/mariusae/trickle).
 
 This supplements yay-all. It generates checksums for AUR PKGBUILDs.
 
+Note: there is [pkgbuild](https://github.com/diepfote/scripts/blob/1d5b269514ad06f3b23cc933c0fb28daa981ff34/bin/pkgbuild#L16) too. It prints a `PKGBUILD` in the terminal (and opens the AUR page in your browser)
+
 ### Why?  
 
 A PKGBUILD contains a checksum and pkg version section. 
